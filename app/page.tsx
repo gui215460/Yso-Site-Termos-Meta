@@ -1,0 +1,1 @@
+export default function Home(){return(<main style={{maxWidth:800,margin:'60px auto',padding:20,fontFamily:'Arial'}}><h1>YSO System</h1><p>Sistema de autenticação e gerenciamento.</p><ul><li><a href='/privacy'>Política de Privacidade</a></li><li><a href='/terms'>Termos de Serviço</a></li></ul></main>)}

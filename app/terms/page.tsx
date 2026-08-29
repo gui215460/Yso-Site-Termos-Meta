@@ -1,0 +1,1 @@
+export default function Page(){return(<main style={{maxWidth:800,margin:'60px auto',padding:20,fontFamily:'Arial',lineHeight:1.7}}><h1>Termos de Serviço</h1><p>Ao utilizar o YSO System, o usuário concorda em usar a plataforma de forma responsável.</p></main>)}

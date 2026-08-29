@@ -1,0 +1,1 @@
+export default function Page(){return(<main style={{maxWidth:800,margin:'60px auto',padding:20,fontFamily:'Arial',lineHeight:1.7}}><h1>Política de Privacidade</h1><p>O YSO System utiliza apenas os dados necessários para autenticação e funcionamento da plataforma.</p></main>)}
